@@ -1,0 +1,7 @@
+crewai
+crewai-tools
+langchain-openai
+streamlit
+pandas
+pydantic
+python-dotenv

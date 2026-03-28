@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual env
+.venv/
+venv/
+ENV/
+
+# Env vars / secrets
+.env
+.env.*
+!.env.example
+
+# Streamlit
+.streamlit/
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
+
+# Project temp artifacts
+_docx_unzipped/
+_tmp/
+CrewAI.zip
